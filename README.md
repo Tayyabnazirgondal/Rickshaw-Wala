@@ -24,28 +24,28 @@ A fun and engaging endless arcade game developed using **Flutter**. Drive your r
 - Material Design
 - Shared Preferences
 
-## Screenshots
+## 📸 Screenshots
 
-### Home
-![Home](screenshots/home.png)
+### Main Menu
+![Main Menu](screenshots/main_menu.jpg)
 
 ### Gameplay
-![Gameplay](screenshots/gameplay.png)
+![Gameplay](screenshots/gameplay_screen.jpg)
 
-### Garage
-![Garage](screenshots/garage.png)
+### Vehicle Garage
+![Vehicle Garage](screenshots/vehicle_garage.jpg)
 
-### Maps
-![Maps](screenshots/maps.png)
+### City Maps
+![City Maps](screenshots/city_maps.jpg)
 
-### Statistics
-![Statistics](screenshots/statistics.png)
+### Player Statistics
+![Player Statistics](screenshots/player_statistics.jpg)
 
 ### Achievements
-![Achievements](screenshots/achievements.png)
+![Achievements](screenshots/achievements_panel.jpg)
 
 ### Settings
-![Settings](screenshots/settings.png)
+![Settings](screenshots/game_settings.jpg)
 
 
 ## Gameplay
